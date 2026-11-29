@@ -480,5 +480,21 @@
     "preview": "themes/youtube-nation/preview.jpg",
     "notes": "",
     "license": ""
+  },
+
+  {
+    "id": "discord-dark-neon",
+    "name": "Discord Dark Neon",
+    "author": "Bates",
+    "authorLink": "https://github.com/B4T3S",
+    "description": "DarkNeon is a blacked out discord theme with bright neon highlights. Made by Bates",
+    "status": "fixed",
+    "fixedOn": "2026-11-29",
+    "fixedBy": "KAZRUTx",
+    "file": "https://fdt-themes.github.io/DiscordDarkNeon/DarkNeon.theme.css",
+    "preview": "https://fdt-themes.github.io/DiscordDarkNeon/DarkNeon.png",
+    "license": "ISC",
+    "notes": "Maintained by FDT (github.com/fdt-themes/DiscordDarkNeon) with Bates' permission."
   }
+
 ]
