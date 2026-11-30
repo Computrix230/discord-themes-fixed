@@ -525,5 +525,21 @@
     "fixedOn": "2026-11-30",
     "fixedBy": "Computrix230",
     "notes": ""
+  },
+
+  {
+    "id": "ai-hayasaka-love",
+    "name": "Ai Hayasaka Love",
+    "author": "whynothacked",
+    "authorLink": "https://vsthemes.org/user/whynothacked/",
+    "license": "",
+    "description": "",
+    "file": "themes/ai-hayasaka-love/ai.theme.css",
+    "preview": "themes/ai-hayasaka-love/preview.jpg",
+    "status": "fixed",
+    "fixedOn": "2026-11-30",
+    "fixedBy": "Computrix230",
+    "notes": ""
   }
+
 ]
