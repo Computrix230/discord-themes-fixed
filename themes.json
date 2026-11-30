@@ -540,6 +540,21 @@
     "fixedOn": "2026-11-30",
     "fixedBy": "Computrix230",
     "notes": ""
+  },
+
+  {
+    "id": "alternative-vista",
+    "name": "Alternative Vista",
+    "author": "Frekk",
+    "authorLink": "https://github.com/deadfrekk",
+    "description": "Cutting edge 2015 theme. Inspired by skeuomorphism, windows aero and the old Steam UI. I brought over some styling from SkeuoCord and DTM-08",
+    "status": "fixed",
+    "fixedOn": "2026-11-30",
+    "fixedBy": "KAZRUTx",
+    "file": "themes/alternative-vista/AlternativeVistaAutoUpdate.theme.css",
+    "preview": "themes/alternative-vista/preview.jpg",
+    "notes": "",
+    "license": ""
   }
 
 ]
