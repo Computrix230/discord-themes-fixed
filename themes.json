@@ -510,6 +510,20 @@
     "fixedOn": "2026-11-30",
     "fixedBy": "Computrix230",
     "notes": ""
-  }
+  },
 
+  {
+    "id": "nino-nakano",
+    "name": "Nino Nakano",
+    "author": "Request",
+    "authorLink": "https://vsthemes.org/user/Request/",
+    "license": "",
+    "description": "",
+    "file": "themes/nino-nakano/nino.theme.css",
+    "preview": "themes/nino-nakano/preview.jpg",
+    "status": "fixed",
+    "fixedOn": "2026-11-30",
+    "fixedBy": "Computrix230",
+    "notes": ""
+  }
 ]
