@@ -555,6 +555,20 @@
     "preview": "themes/alternative-vista/preview.jpg",
     "notes": "",
     "license": ""
-  }
+  },
 
+  {
+    "id": "moon-rabbits-dream-about-virtual",
+    "name": "Moon Rabbits Dream About Virtual",
+    "author": "zuzumi-f",
+    "authorLink": "https://github.com/zuzumi-f",
+    "description": "Based in Tsukino Mito Album Presentation.",
+    "status": "fixed",
+    "fixedOn": "2026-12-1",
+    "fixedBy": "KAZRUTx",
+    "file": "themes/moon-rabbits-dream-about-virtual/Moon-Rabbits-Dream-About-Virtual.theme.css",
+    "preview": "themes/moon-rabbits-dream-about-virtual/preview.jpg",
+    "notes": "",
+    "license": ""
+  }
 ]
