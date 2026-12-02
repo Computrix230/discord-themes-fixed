@@ -9,10 +9,10 @@
 	--dguildchanneltransparency:	0.15;
 	--dmemberlisttransparency:		0.0;
 	--daccentcolor:					190,78,180;
-	
+
 	--dfont:						Whitney, Helvetica Neue, Helvetica, Arial, sans-serif;
 	--dtextshadow:					transparent;
-	
+
 	--dbackground:					url(https://vsthemes.org/uploads/generator/preview.jpeg);
 	--dbackgroundsize:				cover;
 	--dbackgroundposition:			center;
@@ -27,20 +27,20 @@
 	--vmemberlisttransparency:		var(--memberlistransparency,		var(--dmemberlisttransparency));
 	--vaccentcolor2:				var(--vaccentcolor);
 	--vlinkcolor:					var(--vaccentcolor);
-	
+
 	--vfont:						var(--font,							var(--dfont));
 	--vtextshadow:					var(--textshadow,					var(--dtextshadow));
-	
+
 	--vbackground:					var(--background,					var(--dbackground));
 	--vbackgroundposition:			var(--backgroundposition,			var(--dbackgroundposition));
 	--vbackgroundsize:				var(--backgroundsize,				var(--dbackgroundsize));
 	--vbackgroundblur:				var(--backgroundblur,				var(--dblur));
-	
+
 	--vpopout:						var(--popout,						var(--vbackground));
 	--vpopoutposition:				var(--backgroundposition,			var(--vbackgroundposition));
 	--vpopoutsize:					var(--popoutsize,					var(--vbackgroundsize));
 	--vpopoutblur:					var(--popoutblur,					var(--vbackgroundblur));
-	
+
 	--vbackdrop:					var(--backdrop,						var(--dbackdrop));
 	--vbackdropposition:			var(--backgroundposition,			var(--vbackgroundposition));
 	--vbackdropsize:				var(--backdropsize,					var(--vbackgroundsize));
@@ -70,16 +70,16 @@
 
 /* CODEBLOCK */
 .textContainer-C0szpm {
-    backdrop-filter: blur(10px);
-    border: none;
-    border-radius: 0px;
+	backdrop-filter: blur(10px);
+	border: none;
+	border-radius: 0px;
 }
 .wrapper-3NnKdC, .guilds-1SWlCJ {
 	background-color: rgba(var(--vtransparencycolor), var(--vguildchanneltransparency)) !important;
 }
 .root-SR8cQa, .body-3ND3kc, .bodyInner-245q0L, .footer-1fjuF6, .button-1YfofB,
 .sidebarRegionScroller-3MXcoP, .contentRegion-3nDuYy, .modal-3c3bKg {
-    backdrop-filter: blur(10px);
+	backdrop-filter: blur(10px);
 }
 
 .container-3baos1 {
@@ -975,7 +975,7 @@ body::before {
 .cozy-3raOZG .blockedSystemMessage-2Rk1ek .iconContainer-3GkGRf::after {
 	display: none;
 }
-.selected-2P5D_Z.message-2qnXI6.cozy-3raOZG .header-23xsNx::after, 
+.selected-2P5D_Z.message-2qnXI6.cozy-3raOZG .header-23xsNx::after,
 .mouse-mode .message-2qnXI6.cozy-3raOZG:hover .header-23xsNx::after,
 .mouse-mode.full-motion .message-2qnXI6.cozy-3raOZG:hover .header-23xsNx::after,
 .mouse-mode .wrapper-1F5TKx.cozy-12kSNU:hover .header-1oLBbW::after,
@@ -1529,7 +1529,7 @@ body::before {
 .searchResult-9tQ1uo {										/* searchpage			searchresult						*/
 	background-color: rgba(var(--vtransparencycolor), 0.2);
 }
-.button-11zvza {											/* searchpage			jumpbutton							*/ 
+.button-11zvza {											/* searchpage			jumpbutton							*/
 	background-color: rgba(var(--vtransparencycolor), 0.4);
 }
 .button-11zvza:hover {
@@ -2195,7 +2195,7 @@ body::before {
 #app-mount .sectionSeparator-2OWiNT {						/* guilddiscovery		separator							*/
 	border-top-color: rgba(var(--fontwhite4), 0.3);
 }
-															/* guilddiscovery		pagebutton							*/
+/* guilddiscovery		pagebutton							*/
 #app-mount .pageButton-MknE-_:not(.activeButton-1BJAiN):hover {
 	background-color: rgba(var(--vtransparencycolor), 0.3);
 	color: rgb(var(--fontwhite1));
@@ -2752,7 +2752,7 @@ body::before {
 	background-color: rgba(var(--vtransparencycolor), 0.4);
 }
 #app-mount .footerImage-4UrEF0 {
-    background-image: url(https://discordapp.com/assets/36d0e0bb009fa362c2533003c0af67b5.svg);
+	background-image: url(https://discordapp.com/assets/36d0e0bb009fa362c2533003c0af67b5.svg);
 	opacity: 0.6;
 }
 
@@ -4535,20 +4535,20 @@ body::before {
 }
 
 .body-3iLsc4, .footer-1fjuF6, .footer-1FPmkC, .footer-2gL1pp {
-    background-color: transparent !important;
-    backdrop-filter: blur(var(--blur));
+	background-color: transparent !important;
+	backdrop-filter: blur(var(--blur));
 }
 
 .circleIconButton-1QV--U:hover, .hasMore-3e72_v {
-    background: transparent;
+	background: transparent;
 }
 
 .circleIconButton-1QV--U {
-    box-shadow: none;
-    text-shadow: 0 0 0;
-    border-radius: .25em !important;
-    background: transparent;
-    color: rgba(255,255,255,.7) !important;
+	box-shadow: none;
+	text-shadow: 0 0 0;
+	border-radius: .25em !important;
+	background: transparent;
+	color: rgba(255,255,255,.7) !important;
 }
 
 .circleButtonMask-1_597P {
@@ -4556,29 +4556,29 @@ body::before {
 }
 
 .divider-JfaTT5 {
-    background: transparent;
-    border: none !important;
-    margin: .5rem 1rem 0 1rem !important;
-    border-radius: 5px;
-    padding-bottom: 1.35rem;
+	background: transparent;
+	border: none !important;
+	margin: .5rem 1rem 0 1rem !important;
+	border-radius: 5px;
+	padding-bottom: 1.35rem;
 }
 
 .separator-gCa7yv, #bd-settings-sidebar:before {
-    content: "";
-    display: block;
-    background: radial-gradient(circle, var(--animation)) !important;
-    background-size: 1000% 100% !important;
-    -webkit-animation: K2KBG var(--time) ease infinite !important;
-    animation: K2KBG var(--time) ease infinite !important;
-    border: none !important;
-    border-radius: .15em;
-    padding-top: .25em;
+	content: "";
+	display: block;
+	background: radial-gradient(circle, var(--animation)) !important;
+	background-size: 1000% 100% !important;
+	-webkit-animation: K2KBG var(--time) ease infinite !important;
+	animation: K2KBG var(--time) ease infinite !important;
+	border: none !important;
+	border-radius: .15em;
+	padding-top: .25em;
 }
 
 .content-1o0f9g {
-    background: transparent;
-    margin-top: 1.5em;
-    font-size: .85em;
+	background: transparent;
+	margin-top: 1.5em;
+	font-size: .85em;
 }
 
 .panels-j1Uci_>.container-3baos1 {
@@ -4586,11 +4586,11 @@ body::before {
 }
 
 .scroller-305q3I {
-    background-color: transparent;
+	background-color: transparent;
 }
 
 .folder-1hbNCn {
-    background: transparent;
+	background: transparent;
 }
 
 .headerTag-2pZJzA {											/* header				headertag							*/
@@ -4792,7 +4792,7 @@ body::before {
 	background-color: rgba(var(--vtransparencycolor), 0.3);
 }
 .categoryItemDefaultCategorySelected-_HCKoz,				/* picker				categoryitem selected				*/
-.categoryItemDefaultCategorySelected-_HCKoz:hover,		
+.categoryItemDefaultCategorySelected-_HCKoz:hover,
 .stickerCategorySelected-2uaMAG,							/* picker				stickercategoryitem selected		*/
 .stickerCategorySelected-2uaMAG:hover {
 	background-color: rgb(var(--vaccentcolor));
@@ -4800,7 +4800,7 @@ body::before {
 .categoryItemDefaultCategorySelected-_HCKoz svg,			/* picker				categoryitem selected				*/
 .categoryItemDefaultCategorySelected-_HCKoz:hover svg,
 .stickerCategorySelected-2uaMAG svg,						/* picker				stickercategoryitem selected		*/
-.stickerCategorySelected-2uaMAG:hover svg {	
+.stickerCategorySelected-2uaMAG:hover svg {
 	filter: drop-shadow(1px 1px var(--vtextshadow));
 }
 
@@ -5081,7 +5081,7 @@ body::before {
 	opacity: 0.6;
 }
 
-															/* popout				active tab							*/
+/* popout				active tab							*/
 #app-mount .header-2-Imhb .tabBar-1kuXvJ .tab-ck0077.active-1MbGPa {
 	background-color: rgb(var(--vaccentcolor));
 }
@@ -7095,7 +7095,7 @@ html .bd-toast.toast-warn.icon::before {
 	background: rgba(var(--vtransparencycolor), 0.2);
 	border-top-color: rgba(var(--vtransparencycolor), 0.3);
 	box-shadow: 0 2px 3px 0 rgba(var(--vtransparencycolor), 0.1);
-}		
+}
 .bd-modal-wrapper .tab-bar-container .tab-bar-item {		/* modal				tabbaritem							*/
 	color: rgb(var(--fontwhite1)) !important;
 }
@@ -7108,7 +7108,7 @@ html .bd-toast.toast-warn.icon::before {
 	border-color: rgba(var(--fontwhite4), 0.3);
 	color: rgb(var(--fontwhite1));
 }
-	
+
 #pubslayer .ui-tab-bar-item,
 #app-mount #bd-settings-sidebar .ui-tab-bar-item {			/* sidebar				item								*/
 	color: rgb(var(--fontwhite3));
@@ -7598,7 +7598,7 @@ html .colorDefault-XdNdIp .bg-8df5St {
 	transform: none;
 	top: -50px;
 }
-.bf-toolbar::after {	
+.bf-toolbar::after {
 	content: "";
 	display: block;
 	position: absolute;
@@ -7890,32 +7890,32 @@ html:only-child > head + body > div#app-mount.appMount-3lHmkl > div.app-1q1i1E >
 
 
 .sidebarRegion-VFTUkN, .contentRegion-3nDuYy {
-display: inline-block !important;
-overflow-y: auto !important;
+	display: inline-block !important;
+	overflow-y: auto !important;
 }
 
 .container-2wlB3z {
-background: transparent;
+	background: transparent;
 }
 
 .tutorialContainer-11ICd5 .wrapper-25eVIn .childWrapper-anI2G9 {
-/* background: var(--image-home-icon) !important;
-background-position: var(--image-home-icon-position) !important;
-background-repeat: no-repeat !important;
-background-size: var(--image-home-icon-zoom) !important;
-border-radius: var(--image-home-icon-shape); */
+	/* background: var(--image-home-icon) !important;
+    background-position: var(--image-home-icon-position) !important;
+    background-repeat: no-repeat !important;
+    background-size: var(--image-home-icon-zoom) !important;
+    border-radius: var(--image-home-icon-shape); */
 
-background: rgba(var(--vtransparencycolor), 0.3) !important;
+	background: rgba(var(--vtransparencycolor), 0.3) !important;
 }
 
 .homeIcon-AaowEC {
-visibility: hidden;
+	visibility: hidden;
 }
 
 /* FIX NEW YEAR - 2022 Update BetterDiscord */
 .homeIcon__560eb {color: transparent !important;}
-.app_QbT-Jy, 
-.wrapper_5dqHTG, 
+.app_QbT-Jy,
+.wrapper_5dqHTG,
 .scroller_5dqHTG,
 .privateChannels_u88IQl,
 .scroller_Bce46W,
@@ -7924,7 +7924,7 @@ visibility: hidden;
 .theme-dark .container_zrUwGA,
 .channelTextArea_z_gUBg,
 .container_H5ozaj,
-.members_86es0b, 
+.members_86es0b,
 .members_86es0b > div,
 .layer_Fd0FEH,
 .container_GNEh_C,
@@ -7963,7 +7963,7 @@ body::before,
 .container_J1Adu_,
 .chatContent_z_gUBg,
 .container_g6VwXp {
-    background: transparent !important;
+	background: transparent !important;
 }
 
 .container_g6VwXp,
@@ -7973,7 +7973,7 @@ body::before,
 .chatContent_z_gUBg,
 .members_86es0b,
 .userPanelOuter_c69a7b {
-    background: transparent !important;
+	background: transparent !important;
 }
 
 
@@ -7981,27 +7981,38 @@ body::before,
 
 .theme-dark,
 .theme-light {
-    --deprecated-card-bg: #00000000;
-    --input-background: #00000000;
-    --background-primary: #00000000;
-    --background-secondary: #00000000;
-    --background-secondary-alt: #00000000;
-    --background-tertiary: #00000033;
-    --background-floating: transparent;
-    --deprecated-text-input-bg: transparent;
+	--deprecated-card-bg: #00000000;
+	--input-background: #00000000;
+	--background-primary: #00000000;
+	--background-secondary: #00000000;
+	--background-secondary-alt: #00000000;
+	--background-tertiary: #00000033;
+	--background-floating: transparent;
+	--deprecated-text-input-bg: transparent;
 }
 
 .container__93316,
 .contentRegion_jnk11m {
-    background-color: rgba(var(--vtransparencycolor), var(--vmessagetransparency));
+	background-color: rgba(var(--vtransparencycolor), var(--vmessagetransparency));
 }
 
+/*FDT fix: the transparent resets above use !important so the tints need it too or they never show*/
 .wrapper_5dqHTG,
 .sidebarRegion_jnk11m,
-.sidebar_pog62O {
-    background-color: rgba(var(--vtransparencycolor), var(--vguildchanneltransparency));
+.sidebar_pog62O,
+.container_ybUK7Z.themed_ybUK7Z {
+	background-color: rgba(var(--vtransparencycolor), var(--vguildchanneltransparency)) !important;
 }
 
-.profilePanel_b433b4 {
-    background-color: rgba(var(--vtransparencycolor), var(--vmemberlisttransparency));
+/*FDT fix: member list tint was missing*/
+.profilePanel_b433b4,
+.container_86es0b {
+	background-color: rgba(var(--vtransparencycolor), var(--vmemberlisttransparency)) !important;
+}
+
+/*FDT fix: message bubbles*/
+.message_SY_P2T {
+	box-shadow: inset 0 0 0 100vmax rgba(var(--vtransparencycolor), var(--vmessagetransparency));
+	border-radius: 8px;
+	margin: 0 16px 0 8px;
 }
