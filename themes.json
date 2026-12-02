@@ -600,6 +600,21 @@
     "preview": "themes/aesthethic-vibe-1/preview.jpg",
     "notes": "",
     "license": ""
+  },
+
+  {
+    "id": "night-chilling",
+    "name": "Night Chilling",
+    "author": "Request",
+    "authorLink": "https://vsthemes.org/user/Request/",
+    "description": "",
+    "status": "fixed",
+    "fixedOn": "2026-12-02",
+    "fixedBy": "KAZRUTx",
+    "file": "themes/night-chilling/Night.Chilling.theme.css",
+    "preview": "themes/night-chilling/preview.jpg",
+    "notes": "",
+    "license": ""
   }
 
 ]
