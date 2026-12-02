@@ -570,5 +570,21 @@
     "preview": "themes/moon-rabbits-dream-about-virtual/preview.jpg",
     "notes": "",
     "license": ""
+  },
+
+  {
+    "id": "lily-pichu",
+    "name": "LilyPichu",
+    "author": "Nyria",
+    "authorLink": "https://github.com/NYRI4",
+    "description": "A theme based on @Melonturtle_ stream design.",
+    "status": "fixed",
+    "fixedOn": "2026-12-02",
+    "fixedBy": "KAZRUTx",
+    "file": "themes/lily-pichu/LilyPichu.theme.css",
+    "preview": "themes/lily-pichu/preview.jpg",
+    "notes": "",
+    "license": ""
   }
+
 ]
