@@ -615,6 +615,21 @@
     "preview": "themes/night-chilling/preview.jpg",
     "notes": "",
     "license": ""
+  },
+
+  {
+    "id": "rikka-exe",
+    "name": "Rikka Purple",
+    "author": "Justsenpai_ | szopjle",
+    "authorLink": "https://vsthemes.org/e/31609",
+    "description": "",
+    "status": "fixed",
+    "fixedOn": "2026-12-02",
+    "fixedBy": "KAZRUTx",
+    "file": "themes/rikka-exe/RikkaExe.theme.css",
+    "preview": "themes/rikka-exe/preview.jpg",
+    "notes": "",
+    "license": ""
   }
 
 ]
