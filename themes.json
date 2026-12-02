@@ -585,6 +585,21 @@
     "preview": "themes/lily-pichu/preview.jpg",
     "notes": "",
     "license": ""
+  },
+
+  {
+    "id": "aesthethic-vibe-1",
+    "name": "Aesthethic Vibe #1",
+    "author": "Request",
+    "authorLink": "https://vsthemes.org/user/Request/",
+    "description": "",
+    "status": "fixed",
+    "fixedOn": "2026-12-02",
+    "fixedBy": "KAZRUTx",
+    "file": "themes/aesthethic-vibe-1/Aesthethic.Vibe.1.theme.css",
+    "preview": "themes/aesthethic-vibe-1/preview.jpg",
+    "notes": "",
+    "license": ""
   }
 
 ]

@@ -1,0 +1,38 @@
+/**
+ * @name Aesthethic Vibe #1
+ * @author Request
+ * @version auto updates
+ * @description Theme was created in generator https://vsthemes.org/generator/
+ * @source https://vsthemes.org/en/skins/discord/43473-aesthethic-vibe-1.html
+ * @authorLink https://vsthemes.org/user/Request/
+ * @authorId 2
+*/
+
+/*
+ * Fixed for the 2026 Discord UI by KAZRUTx
+ * Part of the Fixed Discord Themes (FDT) project
+ *   More themes: https://KAZRUTx.github.io/discord-themes-fixed/
+ *   Source:      https://github.com/KAZRUTx/discord-themes-fixed
+ *
+ * Original theme by Request: https://vsthemes.org/en/skins/discord/43473-aesthethic-vibe-1.html
+ * Unofficial update. Report problems with this fix to our repo, not the original author.
+ */
+
+@import url(https://kazrutx.github.io/discord-themes-fixed/lib/vsthemes-generator/basicbackground.css);
+:root {
+    --transparencycolor: 0,0,0;
+    --transparencyalpha: 0.1;
+    --messagetransparency: 0.4;
+    --guildchanneltransparency: 0.5;
+    --memberlistransparency: 0.4;
+    --accentcolor: 130,45,238;
+    --background: url("https://vsthemes.org/uploads/posts/2021-09/1631977672_vibeaesthetic1.webp");
+    --backdrop: rgba(0,0,0,0.2);
+    --backgroundblur: 0px;
+    --popoutblur: 0px;
+    --backdropblur: 0px;
+    --version1_0_5:none;
+    --backgroundsize: cover;
+    --popoutsize: cover;
+    --backdropsize: cover;
+}
