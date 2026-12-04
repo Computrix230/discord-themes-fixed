@@ -1,0 +1,119 @@
+ /* ----- hallows ----- */
+ :root {
+    --projectCabBackground: rgba(15, 17, 28, 1);
+    --projectCabBackground2: rgba(6, 8, 13, 1);
+    --projectCabTextBackground: rgb(0, 0, 0);
+    --projectCabFauxTitleBar: rgba(6, 8, 13, 1);
+    --projectCabTitleBar: rgba(11, 13, 20, 1);
+    --projectCabHover: var(--accent-focused);
+  }
+  
+  /* colors */
+  
+  .theme-dark {
+    --accent: rgba(237, 115, 46, 1);
+    --accent-hover: rgb(237, 115, 46, 0.977);
+    --accent-selected: rgba(237, 115, 46, 0.216);
+    --accent-focused: rgb(237, 115, 46, 0.200);
+    --borders: rgba(237, 115, 46, 1) 2px dotted;
+  }
+  
+  
+  .theme-dark .username_f9f2ca, .theme-dark .messageContent_f9f2ca, .header_c2668b, .marginBottom20_f7730b, .username_d272d6 {
+    color: rgb(255, 255, 255);
+  }
+  
+  .circleIconButton_db6521, .childWrapper_a6ce15, .button_adcaac.buttonColor_adcaac, .button_adcaac .buttonColor_adcaac, .root_dd069c {
+    background-color: black;
+  }
+/*
+        _                                                   _            
+       | |                                        |        | |    o      
+    _  | |  _   __,   ,   _     ,_    _   __,   __|    _|_ | |        ,  
+  |/ \_|/  |/  /  |  / \_|/    /  |  |/  /  |  /  |     |  |/ \   |  / \_
+  |__/ |__/|__/\_/|_/ \/ |__/     |_/|__/\_/|_/\_/|_/   |_/|   |_/|_/ \/ 
+ /|                                                                      
+ \|                                                                      
+                                                                   
+-----------------------* instructions *----------------------------
+-
+- * replacing the background image is quite simple
+-   > upload your desired image to an image hosting service, like catbox or imgur
+-   > replace the url bellow with a link to that image
+-   > optionally, you can change the background and accent colors + their opacity by messing with the varriables bellow
+*/
+
+/* ------ clear ------ */
+:root {
+       --projectCabBackground: rgba(0, 0, 0, 0, 0.500);
+       --projectCabBackground2: rgba(0, 0, 0, 0.500);
+       --projectCabTextBackground: rgb(0, 0, 0, 0.600);
+       --projectCabTitleBar: rgb(0, 0, 0, 0.500);
+       --projectCabFauxTitleBar: rgb(0, 0, 0, 0.900);
+       --projectCabHover: var(--accent-focused);
+}
+
+/* colors */
+:root {
+       --accent: rgb(124, 124, 124);
+       --accent-hover: rgb(124, 124, 124, 0.977);
+       --accent-selected: rgba(124, 124, 124, 0.216);
+       --accent-focused: rgb(124, 124, 124, 0.200);
+       --borders: rgba(124, 124, 124, 1) 2px dotted;
+}
+
+body {
+       background-image: url("https://files.catbox.moe/4jk6at.jpg");
+       /* replace this url with one that points to your desired background image */
+       background-size: cover;
+}
+/* ----- classy ------ */
+
+:root {
+  --projectCabBackground: rgb(255, 255, 255);
+  --projectCabBackground2: rgb(0, 0, 0);
+  --projectCabBackground3: rgb(0, 0, 0);
+  --projectCabTextBackground: rgb(0, 0, 0);
+  --projectCabGuilds: rgb(27, 26, 31);
+  --projectCabFauxTitleBar: rgb(0, 0, 0);
+  --projectCabTitleBar: rgb(0, 0, 0);
+  --projectCabHover: var(--accent-focused);
+}
+
+/* colors */
+
+:root {
+  --accent: rgb(124, 124, 124);
+  --accent-hover: rgb(124, 124, 124, 0.977);
+  --accent-selected: rgba(124, 124, 124, 0.216);
+  --accent-focused: rgb(124, 124, 124, 0.200);
+  --accent-titles: rgba(198, 168, 55, 1);
+  --borders: rgb(255, 255, 255)  2px dotted;
+}
+
+.theme-dark .username_f9f2ca, .theme-dark .messageContent_f9f2ca, .header_c2668b, .marginBottom20_f7730b, .username_d272d6, .typing_d7ebeb, .username_f3939d, .text_f7ebfd, .title_a1cafe, .header_bf550a, .textContent_cd82a7, .subtext_f3939d, .cozy_f9f2ca .messageContent_f9f2ca, .username_f9f2ca,.username_f3939d, .header_bf550a, .title_a1cafe, .text_f7ebfd {
+       color: black;
+}
+
+.circleIconButton_db6521, .childWrapper_a6ce15, .button_adcaac.buttonColor_adcaac, .button_adcaac .buttonColor_adcaac, .root_dd069c, .circleIconButton_db6521, .ring_dcc7a4,.section_cd82a7:only-child {
+  background-color: black;
+}
+/* ------ black ------ */
+:root {
+    --projectCabBackground: rgb(0, 0, 0);
+    --projectCabBackground2: rgb(0, 0, 0);
+    --projectCabTextBackground: rgb(0, 0, 0);
+    --projectCabTitleBar: rgb(0, 0, 0);
+    --projectCabFauxTitleBar: rgb(0, 0, 0);
+    --projectCabHover: var(--accent-focused);
+  }
+
+/* colors */
+  :root {
+    --accent: rgb(124, 124, 124);
+    --accent-hover: rgb(124, 124, 124, 0.977);
+    --accent-selected: rgba(124, 124, 124, 0.216);
+    --accent-focused: rgb(124, 124, 124, 0.200);
+    --accent-titles: rgba(198, 168, 55, 1);
+    --borders: rgba(124, 124, 124, 1) 2px dotted;
+  }
