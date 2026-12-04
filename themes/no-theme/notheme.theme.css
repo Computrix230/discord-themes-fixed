@@ -36,11 +36,11 @@
 > this is the core of the entire theme
 > it is essential that you do not touch any of these urls, unless you know what you are doing.
 */
-@import url('comp/fonts.css');
-@import url('comp/icons.css');
-@import url('comp/radialstatus.css');
-@import url('comp/selectors.css');
-@import url('comp/variables.css');
+@import url('https://kazrutx.github.io/discord-themes-fixed/themes/no-theme/comp/fonts.css');
+@import url('https://kazrutx.github.io/discord-themes-fixed/themes/no-theme/comp/icons.css');
+@import url('https://kazrutx.github.io/discord-themes-fixed/themes/no-theme/comp/radialstatus.css');
+@import url('https://kazrutx.github.io/discord-themes-fixed/themes/no-theme/comp/selectors.css');
+@import url('https://kazrutx.github.io/discord-themes-fixed/themes/no-theme/comp/variables.css');
 
 
 
@@ -50,7 +50,7 @@
 > replace the last "___.css" with another color option (e.x: "classy.css", "sunset.css")
 > see choices here https://github.com/SlippingGittys-Discord-Themes/Notheme/tree/main/folder/folder%20of%20colors
 */
-@import url('colors/black.css');
+@import url('https://kazrutx.github.io/discord-themes-fixed/themes/no-theme/colors/black.css');
 
 /* 
 /////////////////////////////////////////
