@@ -28,12 +28,12 @@
 }
 
 @font-face {
-    font-family: "m6x11plus";
+    font-family: "balatro";
     src:
-        local("m6x11plus"),
-        url("./assets/m6x11plus.ttf") format("truetype");
+        url('https://kazrutx.github.io/discord-themes-fixed/themes/balatrocord/font/m6x11plus.ttf') format('truetype');
     font-weight: normal;
 }
+
 .bg_Fd0FEH {
     background: url('https://kazrutx.github.io/discord-themes-fixed/themes/balatrocord/balatrocord.jpg') center/cover;
 }
@@ -604,9 +604,9 @@ button {
 }
 
 :root {
-    --font-primary: m6x11plus;
-    --font-header: m6x11plus;
-    --font-display: m6x11plus;
+    --font-primary: balatro;
+    --font-header: balatro;
+    --font-display: balatro;
 }
 
 .markup_ku1OHH,
@@ -758,7 +758,36 @@ button {
 .member_Iy0c7A.member_86es0b.container_J1Adu_.clickable_J1Adu_{
     background:transparent;
 }
-
+.container_BkGrJJ{
+    background:transparent
+}
+.container_FrbQJp, .container_ybUK7Z, .container_HeWz1C{
+    background-color:transparent;
+    background:transparent
+}
+.container_ybUK7Z.themed_ybUK7Z{
+    background:transparent
+}
+.container_SOY5H6.mainCard_BkGrJJ{
+    background:transparent;
+    background-color:transparent;
+}
+.container_zrUwGA, .tabBody_zrUwGA{
+    background:transparent;
+    background-color:transparent;
+}
+.nowPlayingColumn_zrUwGA{
+    background:transparent;
+    background-color:transparent;
+}
+.itemCard_-7KzVR.wrapper_o3hXTo.outer_ERB-Vv.interactive_ERB-Vv.noBackground_ERB-Vv{
+    background:transparent;
+    background-color:transparent;
+}
+.panels_pog62O{
+    background:transparent;
+    background-color:transparent;
+}
 
 
 
