@@ -689,6 +689,21 @@
      "preview": "themes/balatrocord/preview.jpg",
      "notes": "",
      "license": ""
+  },
+
+  {
+    "id": "diskette",
+    "name": "Diskette",
+    "author": "vozercozer",
+    "authorLink": "https://github.com/SlippingGittys-Discord-Themes/Diskette",
+    "description": "A terminally-ill Discord theme inspired by the Spotify-Tui theme",
+    "status": "fixed",
+    "fixedOn": "2026-12-07",
+    "fixedBy": "KAZRUTx",
+    "file": "themes/diskette/Diskette.theme.css",
+    "preview": "themes/diskette/preview.jpg",
+    "notes": "",
+    "license": ""
   }
 
 ]
