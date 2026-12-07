@@ -573,6 +573,21 @@
   },
 
   {
+    "id": "normal-moon-rabbits-dream-about-virtual",
+    "name": "Moon Rabbits Dream About Virtual - Normal",
+    "author": "zuzumi-f",
+    "authorLink": "https://github.com/zuzumi-f",
+    "description": "Based in Tsukino Mito Album Presentation.",
+    "status": "fixed",
+    "fixedOn": "2026-12-7",
+    "fixedBy": "KAZRUTx",
+    "file": "themes/moon-rabbits-dream-about-virtual/NORMAL-Moon-Rabbits-Dream-About-Virtual.theme.css",
+    "preview": "themes/moon-rabbits-dream-about-virtual/normal-preview.jpg",
+    "notes": "",
+    "license": ""
+  },
+
+  {
     "id": "lily-pichu",
     "name": "LilyPichu",
     "author": "Nyria",
