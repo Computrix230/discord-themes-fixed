@@ -704,6 +704,20 @@
     "preview": "themes/diskette/preview.jpg",
     "notes": "",
     "license": ""
-  }
+  },
 
+  {
+    "id": "mobile-v2",
+    "name": "MobileV2",
+    "author": "DaBluLite",
+    "authorLink": "https://github.com/DaBluLite",
+    "description": "A Discord theme based on the 2023 Discord Mobile TabsV2 Layout.",
+    "status": "fixed",
+    "fixedOn": "2026-12-10",
+    "fixedBy": "KAZRUTx",
+    "file": "themes/mobile-v2/MobileV2.theme.css",
+    "preview": "themes/mobile-v2/preview.jpg",
+    "notes": "",
+    "license": "Apache-2.0"
+  }
 ]
